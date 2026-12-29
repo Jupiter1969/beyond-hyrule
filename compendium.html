@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>物种图鉴 | 海拉鲁之外的图鉴</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="site-shell nav">
+        <a class="brand" href="index.html">
+          <strong>海拉鲁之外的图鉴</strong>
+          <span>The Compendium Beyond Hyrule</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a aria-current="page" href="compendium.html">图鉴</a>
+          <a href="observations.html">观察记录</a>
+          <a href="capture.html">随手记录</a>
+          <a href="about.html">关于</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-shell page">
+      <section class="page-head">
+        <div>
+          <div class="eyebrow">Compendium Index</div>
+          <h1>物种图鉴</h1>
+          <p class="intro">
+            按类别浏览所有收录和候选物种。这里不要求一次就正确，低置信度的候选会留在草稿里，等后续观察补证据。
+          </p>
+        </div>
+        <div class="archive-card">
+          <small>SEARCH / FILTER</small>
+          <p>搜索框后续会接入真实数据。现在先按分类浏览：植物、鸟类、昆虫、真菌、两栖爬行和个人种植。</p>
+          <div class="status-row">
+            <span class="status-pill confirmed">已确认</span>
+            <span class="status-pill pending">待确认</span>
+            <span class="status-pill">个人观察</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="category-layout">
+        <aside class="category-nav" aria-label="图鉴分类">
+          <a href="#birds">鸟类 <span>3</span></a>
+          <a href="#plants">植物 <span>3</span></a>
+          <a href="#fungi">真菌 <span>2</span></a>
+          <a href="#insects">昆虫 <span>2</span></a>
+          <a href="#herps">两栖爬行 <span>2</span></a>
+          <a href="#cultivated">个人种植 <span>2</span></a>
+        </aside>
+
+        <div>
+          <section id="birds" class="category-block">
+            <div class="category-title">
+              <h2>鸟类</h2>
+              <span>城市绿化带、公园、河边</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-bulbul.html">
+                <img alt="白头鹎" src="https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?auto=format&fit=crop&w=700&q=82" />
+                <h3>白头鹎</h3>
+                <p class="latin">Pycnonotus sinensis · 已确认 3 次</p>
+              </a>
+              <a class="species-card" href="species-bulbul.html">
+                <img alt="城市鸟类" src="https://images.unsplash.com/photo-1549608276-5786777e6587?auto=format&fit=crop&w=700&q=82" />
+                <h3>鹊鸲</h3>
+                <p class="latin">Copsychus saularis ? · 叫声待确认</p>
+              </a>
+              <a class="species-card" href="species-bulbul.html">
+                <img alt="水边鸟类" src="https://images.unsplash.com/photo-1501706362039-c06b2d715385?auto=format&fit=crop&w=700&q=82" />
+                <h3>夜鹭</h3>
+                <p class="latin">Nycticorax nycticorax · 河边远拍</p>
+              </a>
+            </div>
+          </section>
+
+          <section id="plants" class="category-block">
+            <div class="category-title">
+              <h2>植物</h2>
+              <span>行道树、花坛、路边杂草</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-tallow.html">
+                <img alt="乌桕的秋叶与种子" src="assets/home/tallow.webp" style="object-fit: contain; mix-blend-mode: multiply" />
+                <h3>乌桕</h3>
+                <p class="latin">Triadica sebifera · 行道树</p>
+              </a>
+              <a class="species-card" href="species-mint.html">
+                <img alt="白色小花" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=82" />
+                <h3>疑似绣线菊属</h3>
+                <p class="latin">Spiraea ? · AI 置信度 62%</p>
+              </a>
+              <a class="species-card" href="species-mint.html">
+                <img alt="苔藓" src="https://images.unsplash.com/photo-1519821172141-b5d8f7f02b3d?auto=format&fit=crop&w=700&q=82" />
+                <h3>墙角苔类</h3>
+                <p class="latin">Bryophyta sp. · 待回查</p>
+              </a>
+            </div>
+          </section>
+
+          <section id="fungi" class="category-block">
+            <div class="category-title">
+              <h2>真菌</h2>
+              <span>雨后、落叶、潮湿墙角</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-fungi.html">
+                <img alt="雨后小伞菌" src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=700&q=82" />
+                <h3>墙角小伞菌</h3>
+                <p class="latin">Fungi sp. · 待确认</p>
+              </a>
+              <a class="species-card" href="species-fungi.html">
+                <img alt="树干上的真菌" src="https://images.unsplash.com/photo-1603211224546-7d46c173a8c7?auto=format&fit=crop&w=700&q=82" />
+                <h3>木生菌</h3>
+                <p class="latin">Polyporales ? · 只拍到侧面</p>
+              </a>
+            </div>
+          </section>
+
+          <section id="insects" class="category-block">
+            <div class="category-title">
+              <h2>昆虫</h2>
+              <span>花坛、路灯、阳台</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-fungi.html">
+                <img alt="蝴蝶" src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=700&q=82" />
+                <h3>黄纹蛱蝶</h3>
+                <p class="latin">Nymphalidae sp. · 快速飞过</p>
+              </a>
+              <a class="species-card" href="species-fungi.html">
+                <img alt="昆虫停在叶子上" src="https://images.unsplash.com/photo-1557178985-891ca9b9b01c?auto=format&fit=crop&w=700&q=82" />
+                <h3>小型叶蝉</h3>
+                <p class="latin">Cicadellidae ? · 待查</p>
+              </a>
+            </div>
+          </section>
+
+          <section id="herps" class="category-block">
+            <div class="category-title">
+              <h2>两栖爬行</h2>
+              <span>雨夜、小路、墙边</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-fungi.html">
+                <img alt="蟾蜍" src="https://images.unsplash.com/photo-1516501797293-4c1f935edca9?auto=format&fit=crop&w=700&q=82" />
+                <h3>黑眶蟾蜍</h3>
+                <p class="latin">Duttaphrynus melanostictus · 雨后</p>
+              </a>
+              <a class="species-card" href="species-fungi.html">
+                <img alt="蜥蜴" src="https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?auto=format&fit=crop&w=700&q=82" />
+                <h3>石龙子</h3>
+                <p class="latin">Scincidae ? · 远远看到</p>
+              </a>
+            </div>
+          </section>
+
+          <section id="cultivated" class="category-block">
+            <div class="category-title">
+              <h2>个人种植</h2>
+              <span>阳台、花盆、扦插</span>
+            </div>
+            <div class="species-grid">
+              <a class="species-card" href="species-mint.html">
+                <img alt="薄荷" src="https://images.unsplash.com/photo-1628557044797-f21a177c37ec?auto=format&fit=crop&w=700&q=82" />
+                <h3>薄荷</h3>
+                <p class="latin">Mentha sp. · 阳台观察</p>
+              </a>
+              <a class="species-card" href="species-mint.html">
+                <img alt="盆栽叶片" src="https://images.unsplash.com/photo-1520412099551-62b6bafeb5bb?auto=format&fit=crop&w=700&q=82" />
+                <h3>罗勒</h3>
+                <p class="latin">Ocimum basilicum · 叶片卷曲</p>
+              </a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="site-shell footer-inner">
+        <span>© 2026 海拉鲁之外的图鉴</span>
+        <span>This personal archive is not affiliated with Nintendo or The Legend of Zelda.</span>
+      </div>
+    </footer>
+  </body>
+</html>
