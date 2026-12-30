@@ -24,7 +24,7 @@ const images = scenes.map(([alt],i)=>{
   const image = new Image(2172,724)
   image.alt = t(alt)
   image.fetchPriority = i===initial ? 'high' : 'low'
-  image.src = 'assets/home/season-'+i+'.webp?v=4'
+  image.src = 'assets/home/season-'+i+'.webp?v=5'
   scene.prepend(image)
   return image
 })
