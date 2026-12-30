@@ -93,7 +93,7 @@ function atPosition(x){
   return Math.max(0,Math.min(3,Math.floor((x-first.left)/first.width)))
 }
 slider.onpointermove=e=>{
-  if(startX===undefined || Math.abs(e.clientX-startX)<4)return
+  if(e.pointerType!=='mouse' && (startX===undefined || Math.abs(e.clientX-startX)<4))return
   const i=atPosition(e.clientX)
   if(i!==selected)selectSeason(i)
 }
