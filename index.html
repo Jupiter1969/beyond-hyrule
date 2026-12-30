@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script defer src="language.js?v=4"></script>
 <title>海拉鲁之外的图鉴</title>
-<link rel="stylesheet" href="home.css?v=seasons1">
+<link rel="stylesheet" href="home.css?v=4">
 <script defer src="home-species.js"></script>
-<script defer src="home.js?v=seasons3"></script>
+<script defer src="home.js?v=4"></script>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="assets/home/tallow.webp" alt="">海拉鲁之外的图鉴</a>
-<nav><a aria-current="page" href="./">首页</a><a href="compendium.html">物种图鉴</a><a href="observations.html">观察记录</a><a href="about.html">关于</a></nav>
+<nav><a aria-current="page" href="./">首页</a><a href="compendium.html">物种图鉴</a><a href="about.html">关于</a></nav>
 <button id="search" aria-label="搜索图鉴"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
-<a class="write" href="capture.html"><svg viewBox="0 0 24 24"><path d="M3 21l1-5L18 2l4 4-14 14zM15 5l4 4M12 21h10"/></svg>随手记录</a></header>
+<button type="button" id="language" lang="en">EN</button></header>
 <main>
 <div class="hero">
-<div class="title"><h1>海拉鲁之外的图鉴</h1><div lang="en">The Compendium Beyond Hyrule</div></div>
+<div class="title"><h1>海拉鲁之外的图鉴</h1></div>
 <div class="scene">
 <noscript><img src="assets/home/season-1.webp" width="2172" height="724" alt="夏日村口的石榴树和晚霞" style="display:block;width:100%;height:auto"></noscript>
 <div class="seasons" role="group" aria-label="切换季节" hidden>
@@ -29,10 +30,7 @@
 <a href="compendium.html#fungi"><img alt="" src="assets/home/toadstools.webp">真菌<small>2 种</small></a>
 <a href="compendium.html#herps"><img alt="" src="assets/home/frog.webp">两栖爬行<small>2 种</small></a>
 <a href="compendium.html#cultivated"><img alt="" src="assets/home/camellia.webp">个人种植<small>2 种</small></a></div></section>
-<section><h2>最近观察<a href="observations.html">全部记录 →</a></h2>
-<div class="journal"><a href="observations.html#entry-1"><img alt="" src="assets/home/mushrooms.webp"><small>2026.08.16</small>雨后墙角的伞菌</a>
-<a href="observations.html#entry-2"><img alt="" src="assets/home/blossoms.webp"><small>2026.08.14</small>公司楼下的白色小花</a>
-<a href="observations.html#entry-3"><img alt="" src="assets/home/mint.webp"><small>2026.08.11</small>阳台薄荷的新叶</a></div></section>
+
 </main>
 <dialog aria-label="搜索图鉴"><form method="dialog"><input type="search" aria-label="搜索" placeholder="搜索物种、学名或分类" autofocus><button aria-label="关闭">×</button></form><div id="results"></div></dialog>
 </body></html>

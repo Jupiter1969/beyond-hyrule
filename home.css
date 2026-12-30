@@ -1,11 +1,10 @@
-@font-face{font-family:brush;src:url(assets/home/mashanzheng.ttf)}
 @font-face{font-family:book;src:url(assets/home/zcoolxiaowei.ttf)}
 *{box-sizing:border-box}
 body{margin:0;background:#faf7ee;color:#303e34;font:16px "Songti SC",serif}
 a,button{color:inherit;text-decoration:none}
 button{cursor:pointer;border:none;background:none;padding:0}
 a:hover,button:hover{color:#95432e}
-header,nav,.brand,.write,h2,form{display:flex;align-items:center}
+header,nav,.brand,h2,form{display:flex;align-items:center}
 header{padding:0 5%;height:72px;gap:25px}
 .brand{font:23px book,serif;gap:9px}
 .brand img{width:50px;height:51px;object-fit:contain}
@@ -13,23 +12,18 @@ nav{margin:auto;gap:3vw}
 nav a{padding:9px 0}
 [aria-current]{color:#984430;box-shadow:0 2px #ae6044}
 svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;display:block}
-.write,.write:hover{color:#fffaf0;background:#405c4c;border-radius:6px;padding:10px 16px;gap:9px;font-size:15px}
-.write:hover{background:#324639}
-.write svg{width:17px}
 .hero,.scene{position:relative}
 .scene>img{display:block;width:100%;height:auto;transition:opacity .55s ease}
 .title{position:absolute;z-index:1;top:13%;width:100%;text-align:center;pointer-events:none}
-h1{font:4.15vw/1.2 brush,serif;letter-spacing:.045em;margin:0 0 .65vw}
-.title div{font:italic 1.32vw Georgia,serif;letter-spacing:.045em;color:#685540}
-.title div:before,.title div:after{content:"";display:inline-block;width:3vw;height:1px;background:#ac9071;vertical-align:middle;margin:0 1vw}
+h1{font:3.6vw/1.2 book,serif;letter-spacing:.045em;margin:0 0 .65vw}
 .plant,.plant button,.plant a{position:absolute}
 .plant{pointer-events:none}
 .scene{aspect-ratio:3}
 .scene>img{position:absolute;inset:0;opacity:0}
 .scene>img.current{opacity:1}
-.seasons:not([hidden]){display:flex;position:absolute;z-index:2;left:50%;bottom:6%;transform:translateX(-50%);padding:4px;border:1px solid #fff9;background:#fffdf359;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border-radius:40px;box-shadow:0 2px 12px #34352b22;touch-action:pan-y;user-select:none;--step:clamp(46px,4vw,62px)}
-.seasons:before{content:"";position:absolute;width:var(--step);top:4px;bottom:4px;border-radius:40px;background:#304b40dc;transform:translateX(calc(var(--pos,0)*100%));transition:transform .32s ease}
-.seasons button{width:var(--step);height:34px;position:relative;font:17px book,serif;color:#1e3028;text-shadow:0 0 5px #fff;touch-action:pan-y;border-radius:30px}
+.seasons:not([hidden]){display:flex;position:absolute;z-index:2;left:50%;bottom:6%;transform:translateX(-50%);padding:4px;border:1px solid #fff6; background:#fffdf32e;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);border-radius:40px;box-shadow:0 2px 12px #34352b22;touch-action:pan-y;user-select:none;--step:clamp(36px,3vw,48px)}
+.seasons:before{content:"";position:absolute;width:var(--step);top:4px;bottom:4px;border-radius:40px;background:#304b40ac;transform:translateX(calc(var(--pos,0)*100%));transition:transform .32s ease}
+.seasons button{width:var(--step);height:27px;position:relative;font:15px book,serif;color:#1e3028;text-shadow:0 0 5px #fff;touch-action:pan-y;border-radius:30px}
 .seasons button[aria-pressed=true]{color:white;text-shadow:none}
 @media(max-width:800px){.seasons:not([hidden]){bottom:auto;top:calc(100% + 10px);background:#e1e7dc88}.hero{margin-bottom:72px}}
 @media(prefers-reduced-motion:reduce){.seasons:before,.scene>img{transition:none}}
@@ -70,11 +64,9 @@ input{flex:1;min-width:0;padding:10px;background:transparent;border:0;font-size:
 header{height:auto;flex-wrap:wrap;gap:7px 14px;padding:10px 4%}
 .brand{font-size:18px;margin-right:auto;gap:3px}
 .brand img{width:32px;height:36px}
-.write{font-size:13px;padding:8px;gap:4px}
 nav{order:1;width:100%;justify-content:space-evenly;font-size:15px}
 .title{position:relative;padding:20px 0 12px;background:linear-gradient(#faf7ee,#f8eade)}
 h1{font-size:9vw;margin-bottom:7px}
-.title div{font-size:3.6vw}
 .scene>img{mask-image:linear-gradient(transparent,#000 14%)}
 .scene{background:#f8eade}
 .grid{grid-template-columns:repeat(3,1fr);row-gap:20px}
@@ -89,3 +81,10 @@ h2{font-size:22px;gap:12px}
 .p4 a{top:10%}
 }
 
+
+:lang(en) h1{font:3vw Georgia,serif;letter-spacing:0}
+html[lang=en] .grid a{font-size:16px;letter-spacing:0}
+
+#language{cursor:pointer;color:#364e40;background:transparent;font:15px Georgia,serif;padding:6px 12px;border:1px solid #405c4c66;border-radius:20px}
+#language:hover{background:#405c4c;color:white}
+html[lang=en] .seasons:not([hidden]){--step:74px}

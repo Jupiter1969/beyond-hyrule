@@ -22,9 +22,9 @@ const month = Number(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Shanghai',m
 const initial = Math.floor(((month + 9) % 12) / 3)
 const images = scenes.map(([alt],i)=>{
   const image = new Image(2172,724)
-  image.alt = alt
+  image.alt = t(alt)
   image.fetchPriority = i===initial ? 'high' : 'low'
-  image.src = 'assets/home/season-'+i+'.webp'
+  image.src = 'assets/home/season-'+i+'.webp?v=4'
   scene.prepend(image)
   return image
 })
@@ -65,10 +65,10 @@ function selectSeason(i){
     plant.hidden = !name
     if(!name) return
     const [latin,url] = species[name]
-    plant.querySelector('button').setAttribute('aria-label',name)
+    plant.querySelector('button').setAttribute('aria-label',t(name))
     const link = plant.querySelector('a')
     link.href=url
-    link.innerHTML=name+'<i>'+latin+'</i><small>'+(name==='乌桕'?'查看图鉴 →':'查看资料 ↗')+'</small>'
+    link.innerHTML=t(name)+'<i>'+latin+'</i><small>'+t(name==='乌桕'?'查看图鉴 →':'查看资料 ↗')+'</small>'
   })
   function display(){
     if(selected!==i) return
@@ -116,16 +116,16 @@ function searchSpecies() {
   const term = input.value.trim().toLowerCase()
   results.replaceChildren()
   for (const item of homeSpecies) {
-    if (![item.name,item.latin,item.category,item.summary].join(' ').toLowerCase().includes(term)) continue
+    if (![item.name,item.latin,item.category,item.summary,t(item.name),t(item.category),t(item.summary)].join(' ').toLowerCase().includes(term)) continue
     const link = document.createElement('a')
     link.href = item.href
-    link.textContent = item.name + ' · ' + item.category
+    link.textContent = t(item.name) + ' · ' + t(item.category)
     const note = document.createElement('small')
-    note.textContent = item.latin + '　' + item.summary
+    note.textContent = item.latin + '　' + t(item.summary)
     link.append(note)
     results.append(link)
   }
-  if (!results.childElementCount) results.textContent = '没有找到匹配的物种'
+  if (!results.childElementCount) results.textContent = t('没有找到匹配的物种')
 }
 input.oninput = searchSpecies
 document.querySelector('#search').onclick = () => {
@@ -133,3 +133,8 @@ document.querySelector('#search').onclick = () => {
   searchSpecies()
   dialog.showModal()
 }
+document.addEventListener('languagechange',()=>{
+  images.forEach((image,i)=>image.alt=t(scenes[i][0]))
+  selectSeason(selected)
+  if(dialog.open) searchSpecies()
+})
