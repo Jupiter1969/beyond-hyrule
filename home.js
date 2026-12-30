@@ -19,7 +19,7 @@ const scenes = [
   ['冬日山头薄雪，乌桕枝头留着白色种子','乌桕','白山茶',null]
 ]
 const month = Number(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Shanghai',month:'numeric'}).format(new Date()))
-const initial = Math.floor(month % 12 / 3)
+const initial = Math.floor(((month + 9) % 12) / 3)
 const images = scenes.map(([alt],i)=>{
   const image = new Image(2172,724)
   image.alt = alt
